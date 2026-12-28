@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading tracker | Portfolio demo</title><link rel="stylesheet" href="style.css"><script src="report.js" defer></script><script src="ui.js" defer></script></head>
+<body><a class="skip" href="#main">Skip to report</a>
+<header><div class="wrap"><span class="brand">ATAVAS TECHNOLOGIES</span><span class="pill">Fictional data · Portfolio demo</span></div></header>
+<main class="wrap" id="main" tabindex="-1">
+<p class="eyebrow">Literacy program reporting</p><h1>Monthly reading activity</h1><p class="intro">Explore an independent demonstration of month and site filtering, reading totals and CSV export. This is not the live application.</p>
+<section class="panel" aria-label="Report filters">
+<div class="filters"><div><label for="month">Report month</label><select id="month"><option value="2026-11">November 2026</option><option value="2026-12" selected>December 2026</option><option value="2027-01">January 2027 (empty)</option></select></div>
+<div><label for="site">Demo location</label><select id="site"><option value="all">All sites</option><option>Demo Site A</option><option>Demo Site B</option></select></div><button id="export" type="button" disabled>Download CSV</button></div></section>
+<section aria-label="Report totals" class="stats"><article><span>Reading minutes</span><strong id="minutes">—</strong></article><article><span>Sessions</span><strong id="sessions">—</strong></article><article><span>Distinct readers</span><strong id="readers">—</strong></article></section>
+<section class="panel"><h2>Student activity by site</h2><div id="status" role="status" aria-live="polite"></div><div class="table-wrap"><table><thead><tr><th scope="col">Fictional reader</th><th scope="col">Site</th><th scope="col">Sessions</th><th scope="col">Minutes</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<noscript>Please enable JavaScript to view the synthetic report.</noscript>
+<footer>Original demonstration · No authentication, network calls, persistent data or client records. The production security model is documented separately.</footer></main></body></html>
